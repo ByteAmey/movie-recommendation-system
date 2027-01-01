@@ -5,7 +5,7 @@ const message = document.getElementById("message");
 const results = document.getElementById("results");
 
 form.addEventListener("submit", async function (event) {
-    event.preventDefault(); // stops the page from reloading
+    event.preventDefault();
 
     const movie = input.value.trim();
 
