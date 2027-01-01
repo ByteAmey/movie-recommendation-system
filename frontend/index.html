@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Recommender</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Movie Recommender</h1>
+        <p class="intro">Type a movie you like and get 10 similar ones.</p>
+
+        <form id="search-form">
+            <input type="text" id="movie-input" placeholder="Movie name" aria-label="Movie name" required>
+            <button type="submit" id="search-button">Recommend</button>
+        </form>
+
+        <p id="message" aria-live="polite"></p>
+
+        <ol id="results"></ol>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
